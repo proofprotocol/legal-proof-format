@@ -90,7 +90,7 @@ The cover document is a human-readable PDF that summarizes:
 - NIST Beacon pulse references
 - Verification instructions in plain language
 - Regulatory framework mappings
-- Contact information for Craig Ellrod
+- Contact information for the issuer
 
 The cover document is not the proof. The evidence.jsonl and verifier.txt are the proof. The cover document is the translation layer for non-technical consumers.
 
@@ -146,13 +146,13 @@ Regulatory mappings are informational. They document which framework controls th
     {
       "event": "submitted_to_proofregister",
       "timestamp": "RFC 3339 UTC",
-      "actor": "Craig Ellrod ProofRegister™ API",
+      "actor": "ProofRegister™ API",
       "anchor_pulse_index": 0
     },
     {
       "event": "proofstamp_issued",
       "timestamp": "RFC 3339 UTC",
-      "actor": "Craig Ellrod",
+      "actor": "Craig Thomas Ellrod",
       "proofstamp_id": "PS-YYYY-NNNNN"
     },
     {
@@ -211,10 +211,10 @@ A conforming implementation MUST be able to ignore an unknown extension and stil
 
 ## 8. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
