@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-010 · Legal Attestation Format
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
